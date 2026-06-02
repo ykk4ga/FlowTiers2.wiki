@@ -1,4 +1,4 @@
-# FlowTiers 1.14
+# FlowTiers 1.10-1.14
 
   **New — Nametag Layout Editor**
   - Reworked the nametag layout changer — drag modules between the **left** and **right** of your name
@@ -16,16 +16,16 @@
   - Fixed nametag rendering
   - Fixed author name misspelling (decl → fecl)
 
----
+  ---
 
-# FlowTiers 1.9
+  # FlowTiers 1.9
 
   **New**
   - Added a separator for cleaner UI
   - New player stats screen, plus more info shown on the leaderboard
 
   **Compatibility**
-  - Now works with Lunar Client 
+  - Now works with Lunar Client
 
   **Changed**
   - Small tweaks across various areas to improve the overall feel
@@ -106,3 +106,8 @@
   **fabric.mod.json**
   - Added contact links (homepage: flowpvp.gg, issues: GitHub)
   - Added both authors (decl, micahcode)
+
+---
+
+**Older versions:** changes 1.0-1.6 on the old GitHub:
+  [ykk4ga/FlowTiers](https://github.com/ykk4ga/FlowTiers).
