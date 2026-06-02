@@ -110,4 +110,4 @@
 ---
 
 **Older versions:** changes 1.0-1.6 on the old GitHub:
-  [ykk4ga/FlowTiers](https://github.com/ykk4ga/FlowTiers).
+  [ykk4ga/FlowTiers](https://github.com/ykk4ga/FlowTiers)
