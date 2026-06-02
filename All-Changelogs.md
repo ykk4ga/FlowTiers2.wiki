@@ -1,3 +1,23 @@
+# FlowTiers 1.14
+
+  **New — Nametag Layout Editor**
+  - Reworked the nametag layout changer — drag modules between the **left** and **right** of your name
+  - Right-click any module to open its settings
+  - Per-module controls: choose side (Left/Right), toggle **Visible**, toggle **Label** (e.g. for the SR module)
+  - Live preview now shows your **real player stats** instead of placeholders
+
+  **Changed**
+  - General improvements and polish across the mod
+
+  **Compatibility**
+  - NeoForge fixes
+
+  **Fixed**
+  - Fixed nametag rendering
+  - Fixed author name misspelling (decl → fecl)
+
+---
+
 # FlowTiers 1.9
 
   **New**
